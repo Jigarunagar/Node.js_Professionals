@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "name": "node.js_professionals",
+  "version": "1.0.0",
+  "main": "Chapter 1_Getting started with Node.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jigarunagar/Node.js_Professionals.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Jigarunagar/Node.js_Professionals/issues"
+  },
+  "homepage": "https://github.com/Jigarunagar/Node.js_Professionals#readme",
+  "description": ""
+}
